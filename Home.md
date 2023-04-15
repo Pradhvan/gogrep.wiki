@@ -53,5 +53,3 @@ For the other two directories:
 ### Why gogrep and not call is mygrep since the binary that is run is called mygrep ? 
 * I wanted to write a similar project in Python called `pygrep` which would later turn into a blog on lessons learned from writing the same project in two different languages. 
 
-### Why more issues ? 
-* Even though the project was born out of a take home assignment it gave a good understanding of Go even though I have just picked up Go. So to learn more added more complex issues to work on in the project.
